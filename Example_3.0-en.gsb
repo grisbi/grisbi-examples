@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <Grisbi>
 	<General
-		File_version="2.0.0"
-		Grisbi_version="3.0.4"
+		File_version="2.3.2"
+		Grisbi_version="3.92.2"
 		Crypt_file="0"
 		Archive_file="0"
 		File_title="Examples"
@@ -29,6 +29,7 @@
 		Import_fusion_transactions="0"
 		Import_categorie_for_payee="0"
 		Import_fyear_by_value_date="0"
+		Import-ope-nbre-max="45"
 		Import_qif_no_import_categories="0"
 		Import_qif_use_field_extract_method_payment="0"
 		Export_file_format="0"
@@ -62,6 +63,7 @@
 		Metatree_sort_transactions="0"
 		Metatree_unarchived_payees="0"
 		Add_archive_in_total_balance="1"
+		Force-credit-before-debit="0"
 		Bet_array_column_width="15-45-12-12-16"
 		Bet_capital="200000"
 		Bet_currency="0"
@@ -418,8 +420,8 @@
 	<Transaction Ac="2" Nb="129" Id="(null)" Dt="01/14/2024" Dv="(null)" Cu="1" Am="-95.49" Exb="0" Exr="0.00" Exf="0.00" Pa="16" Ca="6" Sca="10" Br="0" No="(null)" Pn="8" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="128" />
 	<Transaction Ac="2" Nb="130" Id="(null)" Dt="01/14/2024" Dv="(null)" Cu="1" Am="-112.51" Exb="0" Exr="0.00" Exf="0.00" Pa="16" Ca="6" Sca="6" Br="0" No="(null)" Pn="8" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="128" />
 	<Transaction Ac="2" Nb="131" Id="(null)" Dt="01/14/2024" Dv="(null)" Cu="1" Am="-51.95" Exb="0" Exr="0.00" Exf="0.00" Pa="16" Ca="6" Sca="2" Br="0" No="(null)" Pn="8" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="128" />
-	<Transaction Ac="3" Nb="132" Id="(null)" Dt="01/04/2023" Dv="(null)" Cu="1" Am="11.96" Exb="0" Exr="0.00" Exf="0.00" Pa="17" Ca="0" Sca="0" Br="0" No="(null)" Pn="11" Pc="(null)" Ma="0" Ar="1" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
-	<Transaction Ac="3" Nb="133" Id="(null)" Dt="01/04/2023" Dv="(null)" Cu="1" Am="11.96" Exb="0" Exr="0.00" Exf="0.00" Pa="17" Ca="0" Sca="0" Br="0" No="(null)" Pn="11" Pc="(null)" Ma="0" Ar="1" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
+	<Transaction Ac="3" Nb="132" Id="(null)" Dt="01/04/2023" Dv="(null)" Cu="1" Am="11.96" Exb="0" Exr="0.00" Exf="0.00" Pa="17" Ca="3" Sca="2" Br="0" No="(null)" Pn="11" Pc="(null)" Ma="0" Ar="1" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
+	<Transaction Ac="3" Nb="133" Id="(null)" Dt="01/04/2023" Dv="(null)" Cu="1" Am="11.96" Exb="0" Exr="0.00" Exf="0.00" Pa="17" Ca="3" Sca="2" Br="0" No="(null)" Pn="11" Pc="(null)" Ma="0" Ar="1" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
 	<Transaction Ac="5" Nb="134" Id="(null)" Dt="01/06/2024" Dv="(null)" Cu="1" Am="-28.14" Exb="0" Exr="0.00" Exf="0.00" Pa="18" Ca="18" Sca="11" Br="0" No="Rechargeable battery" Pn="17" Pc="(null)" Ma="3" Ar="0" Au="0" Re="1" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
 	<Transaction Ac="5" Nb="135" Id="(null)" Dt="01/10/2024" Dv="(null)" Cu="1" Am="-32.95" Exb="0" Exr="0.00" Exf="0.00" Pa="19" Ca="19" Sca="7" Br="0" No="(null)" Pn="17" Pc="(null)" Ma="3" Ar="0" Au="0" Re="1" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
 	<Transaction Ac="5" Nb="136" Id="(null)" Dt="01/15/2024" Dv="(null)" Cu="1" Am="-29.16" Exb="0" Exr="0.00" Exf="0.00" Pa="20" Ca="6" Sca="9" Br="0" No="(null)" Pn="17" Pc="(null)" Ma="3" Ar="0" Au="0" Re="1" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
@@ -447,7 +449,6 @@
 	<Transaction Ac="1" Nb="159" Id="(null)" Dt="04/15/2024" Dv="(null)" Cu="1" Am="-23.99" Exb="0" Exr="0.00" Exf="0.00" Pa="7" Ca="18" Sca="16" Br="0" No="(null)" Pn="0" Pc="(null)" Ma="0" Ar="0" Au="1" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
 	<Transaction Ac="1" Nb="160" Id="(null)" Dt="05/15/2024" Dv="(null)" Cu="1" Am="-23.99" Exb="0" Exr="0.00" Exf="0.00" Pa="7" Ca="18" Sca="16" Br="0" No="(null)" Pn="0" Pc="(null)" Ma="0" Ar="0" Au="1" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
 	<Transaction Ac="1" Nb="161" Id="(null)" Dt="06/15/2024" Dv="(null)" Cu="1" Am="-23.99" Exb="0" Exr="0.00" Exf="0.00" Pa="7" Ca="18" Sca="16" Br="0" No="(null)" Pn="0" Pc="(null)" Ma="0" Ar="0" Au="1" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
-	<Transaction Ac="1" Nb="162" Id="(null)" Dt="07/01/2024" Dv="(null)" Cu="1" Am="1200.00" Exb="0" Exr="0.00" Exf="0.00" Pa="6" Ca="4" Sca="5" Br="0" No="(null)" Pn="1" Pc="(null)" Ma="0" Ar="0" Au="1" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
 	<Transaction Ac="1" Nb="164" Id="(null)" Dt="05/05/2024" Dv="(null)" Cu="1" Am="-1175.87" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="0" Sca="0" Br="1" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
 	<Transaction Ac="1" Nb="165" Id="(null)" Dt="05/05/2024" Dv="(null)" Cu="1" Am="-634.03" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="0" Sca="0" Br="0" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="166" Mo="164" />
 	<Transaction Ac="4" Nb="166" Id="(null)" Dt="05/05/2024" Dv="(null)" Cu="1" Am="634.03" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="0" Sca="0" Br="0" No="(null)" Pn="16" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="165" Mo="0" />
@@ -458,18 +459,13 @@
 	<Transaction Ac="4" Nb="171" Id="(null)" Dt="06/05/2024" Dv="(null)" Cu="1" Am="635.62" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="0" Sca="0" Br="0" No="(null)" Pn="16" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="170" Mo="0" />
 	<Transaction Ac="1" Nb="172" Id="(null)" Dt="06/05/2024" Dv="(null)" Cu="1" Am="-473.58" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="15" Sca="3" Br="0" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="169" />
 	<Transaction Ac="1" Nb="173" Id="(null)" Dt="06/05/2024" Dv="(null)" Cu="1" Am="-66.67" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="8" Sca="6" Br="0" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="169" />
-	<Transaction Ac="1" Nb="174" Id="(null)" Dt="07/05/2024" Dv="(null)" Cu="1" Am="-1175.87" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="0" Sca="0" Br="1" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
-	<Transaction Ac="1" Nb="175" Id="(null)" Dt="07/05/2024" Dv="(null)" Cu="1" Am="-637.20" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="0" Sca="0" Br="0" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="176" Mo="174" />
-	<Transaction Ac="4" Nb="176" Id="(null)" Dt="07/05/2024" Dv="(null)" Cu="1" Am="637.20" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="0" Sca="0" Br="0" No="(null)" Pn="16" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="175" Mo="0" />
-	<Transaction Ac="1" Nb="177" Id="(null)" Dt="07/05/2024" Dv="(null)" Cu="1" Am="-472.00" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="15" Sca="3" Br="0" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="174" />
-	<Transaction Ac="1" Nb="178" Id="(null)" Dt="07/05/2024" Dv="(null)" Cu="1" Am="-66.67" Exb="0" Exr="0.00" Exf="0.00" Pa="4" Ca="8" Sca="6" Br="0" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="174" />
 	<Transaction Ac="1" Nb="179" Id="(null)" Dt="06/16/2024" Dv="(null)" Cu="1" Am="-116.27" Exb="0" Exr="0.00" Exf="0.00" Pa="8" Ca="18" Sca="8" Br="0" No="(null)" Pn="3" Pc="(null)" Ma="0" Ar="0" Au="0" Re="0" Fi="0" Bu="0" Sbu="0" Vo="(null)" Ba="(null)" Trt="0" Mo="0" />
-	<Scheduled Nb="1" Dt="08/01/2024" Ac="1" Am="1200.00" Cu="1" Pa="6" Ca="4" Sca="5" Tra="0" Pn="1" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="0" />
-	<Scheduled Nb="2" Dt="08/05/2024" Ac="1" Am="-1175.87" Cu="1" Pa="4" Ca="0" Sca="0" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="1" Mo="0" />
-	<Scheduled Nb="3" Dt="08/05/2024" Ac="1" Am="-609.20" Cu="1" Pa="4" Ca="0" Sca="0" Tra="4" Pn="3" CPn="16" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="Amount to be adjust according to the amortisation table" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="2" />
-	<Scheduled Nb="4" Dt="08/05/2024" Ac="1" Am="-500.00" Cu="1" Pa="4" Ca="15" Sca="3" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="Amount to be adjust according to the amortisation table" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="2" />
-	<Scheduled Nb="5" Dt="08/05/2024" Ac="1" Am="-66.67" Cu="1" Pa="4" Ca="8" Sca="6" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="2" />
-	<Scheduled Nb="6" Dt="08/15/2024" Ac="1" Am="-23.99" Cu="1" Pa="7" Ca="18" Sca="16" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="0" />
+	<Scheduled Nb="1" Dt="07/01/2024" Ac="1" Am="1200.00" Cu="1" Pa="6" Ca="4" Sca="5" Tra="0" Pn="1" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="0" />
+	<Scheduled Nb="2" Dt="07/05/2024" Ac="1" Am="-1175.87" Cu="1" Pa="4" Ca="0" Sca="0" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="1" Mo="0" />
+	<Scheduled Nb="3" Dt="07/05/2024" Ac="1" Am="-609.20" Cu="1" Pa="4" Ca="0" Sca="0" Tra="4" Pn="3" CPn="16" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="Amount to be adjust according to the amortisation table" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="2" />
+	<Scheduled Nb="4" Dt="07/05/2024" Ac="1" Am="-500.00" Cu="1" Pa="4" Ca="15" Sca="3" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="Amount to be adjust according to the amortisation table" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="2" />
+	<Scheduled Nb="5" Dt="07/05/2024" Ac="1" Am="-66.67" Cu="1" Pa="4" Ca="8" Sca="6" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="2" />
+	<Scheduled Nb="6" Dt="07/15/2024" Ac="1" Am="-23.99" Cu="1" Pa="7" Ca="18" Sca="16" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="2" Pei="0" Pep="0" Dtl="(null)" Br="0" Mo="0" />
 	<Scheduled Nb="7" Dt="12/16/2024" Ac="1" Am="-116.27" Cu="1" Pa="8" Ca="18" Sca="8" Tra="0" Pn="3" CPn="0" Pc="(null)" Fi="0" Bu="0" Sbu="0" No="(null)" Au="0" Fd="0" Pe="6" Pei="2" Pep="6" Dtl="(null)" Br="0" Mo="0" />
 	<Party Nb="2" Na="Dr. Leo Themole" Txt="(null)" Search="(null)" IgnCase="0" UseRegex="0" />
 	<Party Nb="4" Na="Loan Credit" Txt="(null)" Search="(null)" IgnCase="0" UseRegex="0" />
@@ -494,13 +490,6 @@
 	<Party Nb="24" Na="Freddie Bald" Txt="(null)" Search="(null)" IgnCase="0" UseRegex="0" />
 	<Party Nb="25" Na="The Capsule" Txt="(null)" Search="(null)" IgnCase="0" UseRegex="0" />
 	<Party Nb="26" Na="HSBC / Paddington" Txt="(null)" Search="(null)" IgnCase="0" UseRegex="0" />
-	<Category Nb="1" Na="Other income" Kd="0" />
-	<Sub_category Nbc="1" Nb="2" Na="Family allowance" />
-	<Sub_category Nbc="1" Nb="4" Na="Gambling" />
-	<Sub_category Nbc="1" Nb="5" Na="Mutual insurance" />
-	<Sub_category Nbc="1" Nb="6" Na="Social security" />
-	<Sub_category Nbc="1" Nb="3" Na="Tax credit" />
-	<Sub_category Nbc="1" Nb="1" Na="Unemployment benefit" />
 	<Category Nb="2" Na="Retirement" Kd="0" />
 	<Sub_category Nbc="2" Nb="2" Na="Pension" />
 	<Sub_category Nbc="2" Nb="1" Na="Retirement Fund" />
@@ -516,9 +505,15 @@
 	<Sub_category Nbc="4" Nb="1" Na="Overtime" />
 	<Sub_category Nbc="4" Nb="4" Na="Success fee" />
 	<Category Nb="5" Na="Misc. income" Kd="0" />
+	<Sub_category Nbc="5" Nb="4" Na="Family allowance" />
+	<Sub_category Nbc="5" Nb="5" Na="Gambling" />
 	<Sub_category Nbc="5" Nb="1" Na="Gifts" />
+	<Sub_category Nbc="5" Nb="6" Na="Mutual insurance" />
 	<Sub_category Nbc="5" Nb="2" Na="Refunds" />
 	<Sub_category Nbc="5" Nb="3" Na="Second hand sales" />
+	<Sub_category Nbc="5" Nb="7" Na="Social security" />
+	<Sub_category Nbc="5" Nb="8" Na="Tax credit" />
+	<Sub_category Nbc="5" Nb="9" Na="Unemployment benefit" />
 	<Category Nb="6" Na="Food" Kd="1" />
 	<Sub_category Nbc="6" Nb="2" Na="Baker" />
 	<Sub_category Nbc="6" Nb="1" Na="Bar" />
@@ -605,8 +600,6 @@
 	<Sub_category Nbc="19" Nb="10" Na="Sports" />
 	<Sub_category Nbc="19" Nb="12" Na="Travels" />
 	<Sub_category Nbc="19" Nb="11" Na="Video" />
-	<Category Nb="20" Na="Loan/Mortgage" Kd="1" />
-	<Sub_category Nbc="20" Nb="1" Na="Capital" />
 	<Category Nb="21" Na="Health" Kd="1" />
 	<Sub_category Nbc="21" Nb="8" Na="Chemist" />
 	<Sub_category Nbc="21" Nb="2" Na="Dentist" />
@@ -641,6 +634,4 @@
 	<Archive Nb="1" Na="Archive from 01/02/2023 to 01/02/2024" Bdte="01/02/2023" Edte="01/02/2024" Fye="0" Rep="(null)" />
 	<Reconcile Nb="1" Na="delayed-debit-card-[liabilities]-1" Acc="5" Idate="02/01/2024" Fdate="03/01/2024" Ibal="0.00" Fbal="0.00" />
 	<Bet Ddte="1" Bet_deb_cash_account_option="0"/>
-	<Bet_graph prefs="forecast_prefs:0:1:0:1:2:0:0:90:50:1:0:0" />
-	<Bet_graph prefs="hist_prefs:0:1:0:1:2:0:0:90:50:1:0:0" />
 </Grisbi>
